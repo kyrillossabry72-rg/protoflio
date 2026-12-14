@@ -1,4 +1,4 @@
-
+let userName = document.getElementById('name')
 const backToTop = document.getElementById("backToTop");
 window.addEventListener("scroll", function () {
     if (window.scrollY > 300) {
@@ -80,7 +80,14 @@ contactForm.addEventListener('submit', function (p) {
         emailError.style.color = "green";
         messageError.textContent = "This is true ✔";
         messageError.style.color = "green";
-        form.reset();
         
     }
+    clearData();
 });
+
+
+function clearData (){
+    userName.value="";
+    email.value="";
+    message.value="";
+}
